@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+backend/.env
+
+# Uploads & AI weights
+uploads/*
+!uploads/.gitkeep
+*.pt
+*.onnx
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

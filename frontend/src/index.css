@@ -1,0 +1,60 @@
+:root {
+  --primary: #1B7F4B;
+  --primary-dark: #115230;
+  --primary-light: #E8F5EE;
+  --secondary: #FBF6EC;
+  --bg: #F8FAF7;
+  --accent: #F48C3B;
+  --accent-light: #FFF1E4;
+  --surface: #FFFFFF;
+  --text-dark: #113C26;
+  --text-charcoal: #263238;
+  --text-muted: #5F6F68;
+  --border: #E2EAE4;
+  --danger: #D64545;
+  --danger-light: #FDECEC;
+  --warning: #E0821D;
+  --warning-light: #FFF4E5;
+  --success: #1B7F4B;
+  --success-light: #E6F4EC;
+  --shadow-sm: 0 2px 8px rgba(17, 60, 38, 0.05);
+  --shadow-md: 0 10px 30px rgba(17, 60, 38, 0.08);
+  --shadow-lg: 0 20px 45px rgba(17, 60, 38, 0.12);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-charcoal);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  color: var(--text-dark);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
